@@ -1,0 +1,19 @@
+@media screen and (max-width: 768px) {
+  .email-box {
+  margin-left: 140px;
+  }
+}
+@media screen and (max-width: 576px) {
+  .section1-content, .section1-img {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .sec-logo {
+  flex-wrap: wrap;
+  justify-content: center;
+  }
+}

@@ -1,0 +1,152 @@
+.container{
+    height:200px;
+    width:1150px;
+    line-height: 150px;
+    background-color: darkgray;
+    margin-top: 20px; 
+    color:black;
+    text-align: center;
+    font-size: 15px;
+    margin-left: 125px;
+}
+
+.col{
+    margin-top: 10px;
+    height:200px;
+    width:1150px;
+    display:flex;
+    margin-left: 125px;
+    justify-content: space-evenly;
+}
+.col-1{
+    height:200px;
+    line-height: 150px;
+    width:380px;
+    text-align: center;
+    background-color:  darkgray;
+}
+.col-2{
+    height:200px;
+    line-height: 150px;
+    width:370px;
+   text-align: center;
+    margin-left: 10px;
+    background-color:  darkgray;
+}
+.col-3{
+    height:200px;
+    text-align: center;
+    line-height: 150px;
+    width:370px;
+    margin-left: 10px;
+    background-color:  darkgray;
+}
+.col_1{
+    margin-top: 10px;
+    height:200px;
+    width:1150px;
+    display:flex;
+    margin-left: 120px;
+    justify-content: space-evenly;
+}
+.col-4{
+    height:200px;
+    line-height: 150px;
+    width:590px;
+   text-align: center;
+    margin-left: 10px;
+    background-color:  darkgray;
+    margin-right: 10px;
+}
+.col-5{
+    height:200px;
+    text-align: center;
+    line-height: 150px;
+    width:590px;
+    margin-left: 10px;
+    background-color:  darkgray;
+}
+.col_2{
+    margin-top: 10px;
+    height:200px;
+    width:1150px;
+    display:flex;
+    margin-left: 120px;
+    justify-content: space-evenly;
+}
+.col-6{
+    height:200px;
+    text-align: center;
+    line-height: 150px;
+    width:290px;
+    margin-left: 10px;
+    background-color:  darkgray;
+}
+.col-7{
+    height:200px;
+    text-align: center;
+    line-height: 150px;
+    width:290px;
+    margin-left: 10px;
+    background-color:  darkgray;
+}
+.col-8{
+    height:200px;
+    text-align: center;
+    line-height: 150px;
+    width:290px;
+    margin-left: 10px;
+    background-color:  darkgray;
+}
+.col-9{
+    height:200px;
+    text-align: center;
+    line-height: 150px;
+    width:290px;
+    margin-left: 10px;
+    background-color:  darkgray;
+}
+.col_3{
+    height:200px;
+    width:1150px;
+    background-color: darkgray;
+    margin-top: 20px;
+    line-height: 150px; 
+    color:black;
+    text-align: center;
+    font-size: 15px;
+    margin-left: 125px;
+}
+.col_4{
+    height:200px;
+    width:1700px;
+     line-height: 150px;
+    background-color: darkgray;
+    margin-top: 20px; 
+    color:black;
+    text-align: center;
+    font-size: 15px;
+}
+.col_5{
+    height:200px;
+    width:1150px;
+    line-height: 150px;
+    padding-left: 20px;
+    background-color: darkgray;
+    margin-top: 20px; 
+    color:black;
+    text-align: left;
+    font-size: 15px;
+    margin-left: 125px;
+}
+.col_6{
+    height:200px;
+     line-height: 150px;
+    width:1700px;
+    background-color: darkgray;
+    margin-top: 20px; 
+    color:black;
+    text-align: center;
+    font-size: 15px;
+}
+

@@ -1,0 +1,503 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none !important;
+  color: #000 !important;
+  font-weight: 600;
+}
+
+.navbarContainer {
+  position: fixed;
+  top: 0;
+  overflow: hidden;
+  width: 100%;
+  z-index: 99;
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.1);
+  padding: 15px 30px;
+}
+
+.logo img {
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+}
+
+.service {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.getintouch {
+  background-color: hsl(349.89deg 100% 65.1%);
+  color: white;
+  font-weight: 500;
+  padding: 8px 30px;
+  transition: .3s ease all;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 1px solid hsl(349.89deg 100% 65.1%);
+}
+
+.getintouch:hover {
+  background-color: transparent;
+  color: #000;
+}
+
+.section1 {
+  padding-top: 30px;
+}
+
+.sec-head {
+  color: hsl(9.06deg 100% 72.75%);
+  padding-top: 50px;
+}
+
+.sec-mid {
+  color: #000;
+  padding-top: 20px;
+  font-size: 40px;
+  font-weight: 800;
+
+}
+
+.sec-para {
+  padding-top: 40px;
+  color: hsl(246.67deg 10.11% 65.1%);
+
+}
+
+.sec-logo {
+  padding-top: 40px;
+  display: flex;
+  justify-content: flex-start;
+  gap: 30px;
+}
+
+.logo-1 img {
+  width: 250px;
+  height: auto;
+  object-fit: contain;
+  background-color: #000;
+  border-radius: 10px;
+  border: 1px solid black;
+  padding: 8px 30px;
+  transition: .3s ease all;
+  cursor: pointer;
+}
+
+.logo-2 img {
+  width: 250px;
+  height: auto;
+  object-fit: contain;
+  background-color: #000;
+  border-radius: 10px;
+  border: 1px solid black;
+  padding: 8px 30px;
+  transition: .3s ease all;
+  cursor: pointer;
+}
+
+.sec2-top {
+  color: #000;
+  text-align: center;
+  padding-top: 100px;
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.section2 {
+  padding-top: 40px;
+  padding-bottom: 100px;
+}
+
+.sec2 {
+  height: auto;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.1);
+}
+
+.sec2-logo {
+  text-align: center;
+}
+
+.sec2-head {
+  color: #000;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.sec2-para {
+  font-size: 13px;
+  text-align: center;
+  padding-left: 15px;
+  padding-right: 15px;
+  color: hsl(246.67deg 10.11% 65.1%);
+}
+
+
+.section3 {
+  margin-top: 50px;
+  padding-bottom: 100px;
+}
+
+.sec3 {
+  padding-top: 100px;
+}
+
+.sec3-head {
+  padding-top: 200px;
+  color: #000;
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.sec3-para1 {
+  padding-top: 40px;
+  font-size: 15px;
+  color: hsl(246.67deg 10.11% 65.1%);
+}
+
+.sec3-para2 {
+  font-size: 15px;
+  margin-top: 20px;
+  color: hsl(246.67deg 10.11% 65.1%);
+}
+
+.sec3-btn {
+  margin-top: 30px;
+  color: hsl(349.89deg 100% 65.1%);
+  background-color: white;
+  font-weight: 500;
+  padding: 8px 30px;
+  transition: .3s ease all;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 1px solid hsl(349.89deg 100% 65.1%);
+}
+
+.sec3-btn:hover {
+  background-color: transparent;
+  color: black;
+}
+
+.sec4 {
+  padding-top: 100px;
+}
+
+.sec4-head {
+  padding-top: 200px;
+  color: #000;
+  font-size: 40px;
+  font-weight: 800;
+  padding-right: 50px;
+}
+
+.sec4-para1 {
+  padding-top: 40px;
+  font-size: 15px;
+  color: hsl(246.67deg 10.11% 65.1%);
+  padding-right: 90px;
+}
+
+.sec4-paras {
+  margin-top: 30px;
+  font-weight: 600;
+}
+
+.bi-check-lg {
+  color: hsl(349.89deg 100% 65.1%);
+  background-color: white;
+  font-weight: 500;
+  padding: 1px 1px 1px 1px;
+  cursor: pointer;
+  border-radius: 8px;
+  border: 2px solid hsl(349.89deg 100% 65.1%);
+}
+
+.sec5 {
+  background-color: hsl(188.57deg 48.84% 91.57%);
+  border: 1px solid hsl(188.57deg 48.84% 91.57%);
+  border-radius: 10px;
+  padding-bottom: 200px;
+}
+
+
+
+.sec5-top {
+  color: #000;
+  text-align: center;
+  padding-top: 100px;
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.sec5-para {
+  padding-top: 30px;
+  font-size: 18px;
+  color: hsl(246.67deg 10.11% 65.1%);
+  text-align: center;
+  font-weight: 500;
+}
+
+
+.sec5-2 {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.swiper {
+  width: 100%;
+  padding: 20px 0;
+}
+
+.swiper-slide {
+  padding:100px 0 100px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.swiper-pagination{
+  padding-top:60px;
+}
+
+.swiper-pagination-bullet{
+  height:10px;
+  width:10px;
+  border:1px solid #EC407A;
+  border-radius:0px;
+  opacity:1;
+}
+.swiper-pagination-bullet-active{
+  background-color: #EC407A;
+}
+
+.accordion-flush {
+  margin-top: 50px;
+}
+
+.sec6-head {
+  color: #000;
+  padding-top: 150px;
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.sec6-para {
+  padding-top: 30px;
+  font-size: 18px;
+  color: hsl(246.67deg 10.11% 65.1%);
+  font-weight: 500;
+}
+
+.accordion-button {
+  font-weight: 800;
+}
+
+.accordion-item {
+  margin-top: 20px;
+  height: auto;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.1);
+}
+
+
+.section7 {
+  padding-top: 100px;
+}
+
+.sec7-head {
+  color: #000;
+  padding-top: 150px;
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.sec7-para {
+  padding-top: 30px;
+  font-size: 18px;
+  color: hsl(246.67deg 10.11% 65.1%);
+  font-weight: 500;
+}
+
+.client-head {
+  padding-right: 200px;
+  padding-left: 10px;
+}
+
+.client-profile {
+  padding-top: 20px;
+  padding-left: 10px;
+  display: flex;
+  justify-content: flex-start;
+  gap: 30px;
+}
+
+.client {
+  padding-top: 20px;
+  padding-left: 50px;
+}
+
+.client1 {
+  padding-top: 20px;
+  z-index: 0;
+}
+
+.client2 {
+  padding-top: 50px;
+  z-index: 1;
+  box-shadow: 0px 8px 8px 0px rgba(0, 0, 0, 0.1);
+}
+
+.client3 {
+  padding-top: 50px;
+  z-index: 0;
+}
+
+.card {
+  height: auto;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.1);
+
+}
+
+.card-text {
+  padding-top: 20px;
+  padding-left: 10px;
+  display: flex;
+  justify-content: flex-start;
+  gap: 30px;
+}
+
+.card-title {
+  font-weight: 800;
+}
+
+.sec8-btn-align {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+}
+
+.sec8-btn {
+  margin-top: 30px;
+  color: hsl(349.89deg 100% 65.1%);
+  background-color: white;
+  font-weight: 500;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: .3s ease all;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 2px solid hsl(349.89deg 100% 65.1%);
+}
+
+.sec8-btn:hover {
+  background-color: transparent;
+  color: black;
+}
+
+.footer {
+  margin-top: 100px;
+  background-color: hsl(188.57deg 48.84% 91.57%);
+}
+
+.h1 {
+  color: hsl(246.67deg 10.11% 65.1%);
+  font-weight: 600;
+}
+
+.h2 {
+  color: hsl(246.67deg 10.11% 65.1%);
+  font-weight: 600;
+}
+
+.color {
+  color: hsl(349.89deg 100% 65.1%);
+}
+
+.head {
+  font-weight: 800;
+  font-size: 25px;
+}
+
+.other {
+  padding-top: 20px;
+  color: hsl(246.67deg 10.11% 65.1%);
+  font-weight: 600;
+  font-size: 15px;
+
+}
+
+.email-box {
+  width: 700px;
+  padding-top: 100px;
+  margin-left: 300px;
+  margin-right: 300px;
+  padding-bottom: 100px;
+  align-self: center;
+}
+
+.email {
+  background-color: white;
+  display: flex;
+  align-self: center;
+  justify-content: space-between;
+  height: auto;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.1);
+  border: 1px solid transparent;
+  border-radius: 10px;
+}
+
+.enter {
+  padding: 50px 50px 50px 50px;
+  color: hsl(246.67deg 10.11% 65.1%);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.foot {
+  padding-left: 100px;
+  padding-right: 100px;
+}
+
+.foot-btn {
+  margin-top: 30px;
+  background-color: hsl(349.89deg 100% 65.1%);
+  color: white;
+  font-weight: 500;
+  padding: 10px 30px;
+  margin-bottom: 30px;
+  margin-right: 10px;
+  transition: .3s ease all;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 2px solid hsl(349.89deg 100% 65.1%);
+}
+
+.foot-btn:hover {
+  background-color: white;
+  color: black;
+}
